@@ -4,11 +4,6 @@ PCB work in KiCAD for the Manhattan University entry in the AIAA Design/Build/Fl
 
 **Author:** Daniel Rawdah
 
-<p align="center">
-  <img src="Screenshot%202026-12-22%20151913.png" width="720" alt="3D render of the Mission 3 Arduino Nano PCB in KiCAD"><br>
-  <sub>3D render of the Mission 3 board in KiCAD.</sub>
-</p>
-
 ---
 
 ## The 2026–27 DBF mission
@@ -39,7 +34,22 @@ The rules set these requirements on the sensor's electronics:
 
 ## My Mission 3 board
 
-I designed this basic Arduino Nano circuit in KiCAD for Mission 3. It carries:
+I designed this basic Arduino Nano circuit in KiCAD for Mission 3.
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="Screenshot%202026-12-22%20151913.png" width="460" alt="3D render of the Mission 3 Arduino Nano PCB in KiCAD"><br>
+      <sub>3D view in KiCAD.</sub>
+    </td>
+    <td align="center">
+      <img src="KiCAD_PCB_Images/images/dbf_mission3_pcb_layout.jpg" width="460" alt="KiCAD PCB layout of the Mission 3 board"><br>
+      <sub>PCB layout in KiCAD.</sub>
+    </td>
+  </tr>
+</table>
+
+The board carries:
 
 - An Arduino Nano footprint (A1) as the controller
 - Three LEDs (D1–D3)
@@ -55,14 +65,31 @@ The mission sets up a chain from the pilot to the sensor lights. The payload tra
 - **Connection to the aircraft:** header J1 is where the board connects to the rest of the system, so the airplane's signal and the sensor's power reach the controller.
 - **Resistors:** R1–R3 limit the current through each LED.
 
-<p align="center">
-  <img src="KiCAD_PCB_Images/images/dbf_mission3_pcb_layout.jpg" width="720" alt="KiCAD PCB layout of the Mission 3 board"><br>
-  <sub>PCB layout in KiCAD.</sub>
-</p>
+---
 
 ## Introductory practice board
 
 My first KiCAD project was an introductory board that I built to start practicing PCB design. I did not design that circuit; it was an exercise in learning the KiCAD workflow, and the skills carried over to the Mission 3 board.
+
+The circuit is built around an LM324 op-amp package (U1) with two 1N914 diodes, 2N2222 and 2N2907 transistors, and a 4 Ω load (R1), along with resistors and capacitors from 10 Ω to 470 µF.
+
+<p align="center">
+  <img src="KiCAD_Intro_Project_Images/images/intro_pcb_schematic.png" width="900" alt="Schematic of the introductory KiCAD practice circuit"><br>
+  <sub>Schematic.</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="KiCAD_Intro_Project_Images/images/intro_pcb_3d_render.png" width="440" alt="3D render of the introductory practice board"><br>
+      <sub>3D view.</sub>
+    </td>
+    <td align="center">
+      <img src="KiCAD_Intro_Project_Images/images/intro_pcb_layout.png" width="440" alt="PCB layout of the introductory practice board"><br>
+      <sub>PCB layout.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Team context
 
