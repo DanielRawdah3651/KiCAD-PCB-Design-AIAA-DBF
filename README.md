@@ -6,32 +6,6 @@ PCB work in KiCAD for the Manhattan University entry in the AIAA Design/Build/Fl
 
 ---
 
-## The 2026–27 DBF mission
-
-The 2026–27 competition asks teams to design, build, and test a UAV with a towed sensor. Missions cover delivering the UAV, transporting sensors in shipping containers, and surveillance by deploying, operating, and recovering the towed sensor. The fly-off is April 15–18, 2027 in Tucson, Arizona.
-
-### Mission 3: Sensor Flight
-
-The payload for Mission 3 is the sensor. The flight sequence in the rules is:
-
-1. After take-off, the sensor is deployed by remote command and must be fully deployed before the first downwind 180-degree turn. The sensor lights are **OFF** at this point.
-2. After the first lap, the lights are commanded to **SOLID ON** before the next upwind turn.
-3. After the second lap, the lights are commanded to **FLASHING ON** before the next upwind turn.
-4. After the final lap, the lights are commanded **OFF** and the sensor is stowed by remote command. It must be fully inside the aircraft before landing.
-
-The mission has a 5-minute window, and the score depends on the number of laps flown and the sensor weight. A successful landing is required to score.
-
-### What the sensor must contain
-
-The rules set these requirements on the sensor's electronics:
-
-- Three separate lights along the sensor body: a forward light, a center light, and an aft light.
-- Three light modes: OFF, SOLID ON, and FLASHING ON.
-- Remote control of the modes through the flight or payload transmitter, with the payload receiver in the airplane and not in the sensor.
-- Control electronics that change the light modes must be in the sensor. The mode signal comes from the airplane over the tow line.
-- The sensor carries its own battery for the lights and control electronics.
-- The sensor deploys on a tow line to at least 1.5 times the wingspan, measured from the airplane's exit point to the front of the sensor.
-
 ## My Mission 3 board
 
 I designed this basic Arduino Nano circuit in KiCAD for Mission 3.
@@ -67,6 +41,34 @@ The mission sets up a chain from the pilot to the sensor lights. The payload tra
 
 ---
 
+## The 2026–27 DBF mission
+
+The 2026–27 competition asks teams to design, build, and test a UAV with a towed sensor. Missions cover delivering the UAV, transporting sensors in shipping containers, and surveillance by deploying, operating, and recovering the towed sensor. The fly-off is April 15–18, 2027 in Tucson, Arizona.
+
+### Mission 3: Sensor Flight
+
+The payload for Mission 3 is the sensor. The flight sequence in the rules is:
+
+1. After take-off, the sensor is deployed by remote command and must be fully deployed before the first downwind 180-degree turn. The sensor lights are **OFF** at this point.
+2. After the first lap, the lights are commanded to **SOLID ON** before the next upwind turn.
+3. After the second lap, the lights are commanded to **FLASHING ON** before the next upwind turn.
+4. After the final lap, the lights are commanded **OFF** and the sensor is stowed by remote command. It must be fully inside the aircraft before landing.
+
+The mission has a 5-minute window, and the score depends on the number of laps flown and the sensor weight. A successful landing is required to score.
+
+### What the sensor must contain
+
+The rules set these requirements on the sensor's electronics:
+
+- Three separate lights along the sensor body: a forward light, a center light, and an aft light.
+- Three light modes: OFF, SOLID ON, and FLASHING ON.
+- Remote control of the modes through the flight or payload transmitter, with the payload receiver in the airplane and not in the sensor.
+- Control electronics that change the light modes must be in the sensor. The mode signal comes from the airplane over the tow line.
+- The sensor carries its own battery for the lights and control electronics.
+- The sensor deploys on a tow line to at least 1.5 times the wingspan, measured from the airplane's exit point to the front of the sensor.
+
+---
+
 ## Introductory practice board
 
 My first KiCAD project was an introductory board that I built to start practicing PCB design. I did not design that circuit; it was an exercise in learning the KiCAD workflow, and the skills carried over to the Mission 3 board.
@@ -90,10 +92,6 @@ The circuit is built around an LM324 op-amp package (U1) with two 1N914 diodes, 
     </td>
   </tr>
 </table>
-
-## Team context
-
-This work is part of the Manhattan University DBF effort with AIAA. On the electronics side my responsibilities include lighting control, servo control, and custom PCB integration.
 
 ## Source
 
